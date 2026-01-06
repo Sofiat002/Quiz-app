@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(6, 6, 90);
+}
+.app{
+    background: white;
+    margin: 100px auto 0;
+    max-width: 600px;
+    border-radius: 30px;
+    padding: 30px ;
+}
+h1 {
+    padding: 20px 40px;
+    border-bottom: 1px solid black;
+    color: rgb(6, 6, 90) ;
+}
+.quests{
+    padding: 20px 40px 10px;
+}
+.answer-buttons{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+ .btn {
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    width: 200px;
+    cursor: pointer;
+    width: 90%;
+}
+
+.correct {
+    background-color: green;
+    color: white;
+}
+
+.incorrect {
+    background-color: red;
+    color: white;
+}
+
+#nexts {
+    padding: 10px 20px;
+    margin: 20px auto 0;
+    border: 0;
+    transition: all 0.3s ease-in-out; 
+}
+#nexts:hover{
+    background-color: #06065a;
+    color: white;
+    transform: scale(1.1);
+}
